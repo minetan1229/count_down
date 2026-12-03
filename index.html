@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Year Countdown</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-effects"></div>
+    <main>
+        <div class="header">
+            <p class="sub-label">COUNTDOWN TO</p>
+            <h1 id="target-year">2027</h1>
+        </div>
+
+        <div class="countdown-container">
+            <div class="time-unit">
+                <div class="value" id="days">000</div>
+                <div class="label">DAYS</div>
+            </div>
+            <div class="separator">:</div>
+            <div class="time-unit">
+                <div class="value" id="hours">00</div>
+                <div class="label">HOURS</div>
+            </div>
+            <div class="separator">:</div>
+            <div class="time-unit">
+                <div class="value" id="minutes">00</div>
+                <div class="label">MINUTES</div>
+            </div>
+            <div class="separator">:</div>
+            <div class="time-unit">
+                <div class="value" id="seconds">00</div>
+                <div class="label">SECONDS</div>
+            </div>
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="year-progress"></div>
+        </div>
+        <p class="progress-text" id="progress-percentage">0% Complete</p>
+
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-value" id="total-hours">0</span>
+                <span class="stat-label">Total Hours</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value" id="total-seconds">0</span>
+                <span class="stat-label">Total Seconds</span>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
